@@ -1,0 +1,300 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f3f5f8;
+  color: #182943;
+  font:
+    15px/1.5 "Segoe UI",
+    Arial,
+    sans-serif;
+}
+nav,
+main {
+  width: min(1180px, 94%);
+  margin: auto;
+}
+header {
+  background: #12243c;
+  color: white;
+}
+nav,
+.row,
+.top,
+.links,
+nav strong,
+#choices,
+.event {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+nav {
+  height: 72px;
+}
+nav strong {
+  font-size: 23px;
+}
+nav span {
+  padding-left: 16px;
+  border-left: 1px solid #53677d;
+  color: #cedbe8;
+}
+nav small {
+  margin-left: auto;
+  color: #8ce4c6;
+}
+small {
+  font-weight: bold;
+  font-size: 12px;
+  color: #425e94;
+  letter-spacing: 1px;
+}
+.row,
+.top,
+.event {
+  justify-content: space-between;
+}
+.top {
+  margin: 32px 0 24px;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: 34px;
+  letter-spacing: -1px;
+}
+h2 {
+  font-size: 19px;
+  letter-spacing: -0.4px;
+}
+p,
+footer {
+  color: #53647b;
+  font-size: 14px;
+}
+p:not(:empty) {
+  margin: 12px 0;
+}
+a {
+  color: #2455b6;
+  font-weight: 600;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 2.35fr 1fr;
+  gap: 22px;
+}
+section,
+aside {
+  min-width: 0;
+}
+.card {
+  padding: 24px;
+  border: 1px solid #dfe5ec;
+  background: white;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px #20375604;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+  background: white;
+  border: 1px solid #cdd7e3;
+  padding: 11px 15px;
+  border-radius: 9px;
+  min-width: 0;
+}
+button,
+summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+button:hover,
+button.chosen {
+  background: #eff4ff;
+  color: #1c54ca;
+  border-color: #5280e1;
+}
+#choices {
+  gap: 8px;
+  margin: 17px 0 22px;
+}
+#choices button {
+  padding: 10px 12px;
+}
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+label[hidden] {
+  display: none;
+}
+#command {
+  flex: 1;
+}
+button.primary {
+  background: #2456ce;
+  color: white;
+  border: 1px solid #2456ce;
+  padding: 12px 22px;
+}
+button.primary:hover {
+  background: #123d9c;
+}
+#file,
+.portal input,
+.portal select {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+}
+#llm {
+  margin: 15px 0 0;
+}
+#status {
+  color: #983f10;
+  font-weight: 600;
+}
+#intro {
+  background: #e8eef8;
+  border: 0;
+}
+ol {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0;
+}
+li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  padding: 8px 0;
+}
+li:before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  flex: none;
+  border-radius: 50%;
+  background: #128263;
+  box-shadow: 0 0 0 4px #e1f6ee;
+}
+.event {
+  font-size: 13px;
+  border-bottom: 1px solid #e8ecf1;
+  padding: 12px 0;
+}
+.event span {
+  color: #627493;
+}
+#refresh {
+  font-size: 12px;
+  padding: 6px 10px;
+}
+.scroll {
+  overflow: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  margin: 16px 0;
+}
+th,
+td {
+  text-align: left;
+  padding: 13px 10px;
+  border-bottom: 1px solid #e7ebf1;
+}
+th {
+  background: #f0f4f9;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+td:first-child {
+  font-weight: 600;
+  white-space: nowrap;
+}
+td:last-child {
+  color: #9e4517;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+details {
+  margin-top: 14px;
+  color: #30548a;
+}
+img {
+  width: 100%;
+  border: 1px solid #e4e6ec;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+#decision {
+  background: #fff5e9;
+  padding: 16px;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+}
+.portal main {
+  margin: 30px auto;
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+}
+.portal form {
+  max-width: 620px;
+  margin-top: 20px;
+}
+.portal button {
+  background: #172d47;
+  color: white;
+}
+#saved {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .card {
+    padding: 16px;
+  }
+  nav span {
+    display: none;
+  }
+  h1 {
+    font-size: 26px;
+  }
+  .top {
+    margin-top: 18px;
+  }
+  #command {
+    flex-basis: 100%;
+  }
+  .links {
+    font-size: 13px;
+  }
+}

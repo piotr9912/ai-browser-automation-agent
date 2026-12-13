@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Relay • Agent przeglądarkowy</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong
+          ><svg width="32" height="32" viewBox="0 0 32 32">
+            <path
+              fill="#feac76"
+              d="M1 7h18v6H1zm12 12h18v6H13zM19 3l9 7-9 7zM13 15l-9 7 9 7z"
+            /></svg
+          >Relay</strong
+        ><span>Operacje finansowe</span><small>● &nbsp; DEMO LOKALNE</small>
+      </nav>
+    </header>
+    <main>
+      <div class="top">
+        <div>
+          <small>PLAYWRIGHT &nbsp; / &nbsp; LANGGRAPH</small>
+          <h1>Agent przeglądarkowy</h1>
+        </div>
+        <div class="links">
+          <a href="/desk" target="_blank" rel="noopener">Summit Desk</a
+          ><a href="/bank" target="_blank" rel="noopener">Cedar Custody</a>
+        </div>
+      </div>
+      <div class="grid">
+        <section>
+          <div class="card">
+            <h2>Wybierz zadanie</h2>
+            <div id="choices"></div>
+            <form>
+              <label for="command">Polecenie</label>
+              <div class="row">
+                <input id="command" required maxlength="180" /><button
+                  class="primary"
+                  id="run"
+                >
+                  Uruchom →
+                </button>
+              </div>
+              <div id="excel" hidden>
+                <p>
+                  Bez pliku użyję wzoru dla FX-102. Możesz zmienić opiekuna na
+                  Marta, Leon lub Anna.
+                </p>
+                <a href="/example.xlsx">Pobierz wzór XLSX ↓</a
+                ><input
+                  type="file"
+                  id="file"
+                  aria-label="Własny XLSX"
+                  accept=".xlsx"
+                />
+              </div>
+              <label id="llm" hidden
+                ><input type="checkbox" id="ai" /> Podsumuj liczby rozbieżności
+                w lokalnej Ollamie</label
+              >
+            </form>
+          </div>
+          <p role="status" id="status"></p>
+          <div id="output" class="card" hidden>
+            <div class="row">
+              <h2 id="title"></h2>
+              <button id="export">Pobierz CSV ↓</button>
+            </div>
+            <div class="scroll"><table id="table"></table></div>
+            <p id="summary"></p>
+            <div id="decision" hidden>
+              <h3>Sprawdź zmianę przed zapisem</h3>
+              <p id="before"></p>
+              <p>
+                Plan wygasa po 5 minutach. Zapis dotyczy tylko lokalnego
+                rejestru.
+              </p>
+              <div class="row">
+                <button id="cancel">Anuluj</button
+                ><button id="approve" class="primary">
+                  Zatwierdź i zapisz
+                </button>
+              </div>
+            </div>
+            <details id="proof">
+              <summary>Zrzut ekranu z przeglądarki agenta</summary>
+              <img id="image" alt="Strona źródłowa otwarta w Chromium" />
+            </details>
+          </div>
+          <div id="intro" class="card">
+            <h2>Jak sprawdzić wynik?</h2>
+            <p>
+              Uruchom porównanie i otwórz oba portale. Sprawdź FX-102 oraz
+              FX-104. Która transakcja ma różne statusy, a która ma zgodny
+              status FAILED?
+            </p>
+          </div>
+        </section>
+        <aside>
+          <div class="card">
+            <small>SESJA CHROMIUM</small>
+            <h2>Przebieg zadania</h2>
+            <ol id="trace">
+              <li>Gotowy do uruchomienia</li>
+            </ol>
+          </div>
+          <div class="card">
+            <div class="row">
+              <h2>Rejestr zmian</h2>
+              <button id="refresh">Odśwież</button>
+            </div>
+            <div id="history"></div>
+            <details>
+              <summary>Aktualne przypisania</summary>
+              <div id="saved"></div>
+            </details>
+          </div>
+        </aside>
+      </div>
+      <footer>
+        Dane fikcyjne · Dwa lokalne portale · Brak połączenia z bankiem
+      </footer>
+    </main>
+  </body>
+</html>

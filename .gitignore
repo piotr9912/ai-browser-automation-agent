@@ -1,0 +1,9 @@
+.venv/
+.env*
+__pycache__/
+*.sqlite3*
+*.db*
+*.pyc
+.ruff_cache/
+*.csv
+*.xlsx
